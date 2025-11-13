@@ -1,7 +1,9 @@
 {
-  "name": "linkedin",
-  "version": "0.1.0",
+  "name": "connectsphere",
+  "version": "1.0.0",
   "private": true,
+  "description": "Deepak's custom social networking clone built with Next.js and Clerk",
+  "author": "Deepak Polasi Sai",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

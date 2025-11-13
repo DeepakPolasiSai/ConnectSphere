@@ -6,7 +6,7 @@ const SearchInput = () => {
     <div>
         <Input 
         type="text" 
-        placeholder="Search" 
+        placeholder="Search ConnectSphere" 
         className="bg-[#EDF3F8] w-80 rounded-lg border-none"
         />
     </div>
